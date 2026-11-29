@@ -6,7 +6,7 @@ on:
       ref:
         description: "Git tag or branch to build (empty = default branch)"
         type: string
-        default: "v0.1.46"
+        default: ""
 
 permissions:
   contents: read
